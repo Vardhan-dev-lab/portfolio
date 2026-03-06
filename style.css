@@ -1,0 +1,162 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#020617,#0f172a);
+color:white;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+position:sticky;
+top:0;
+background:rgba(2,6,23,0.8);
+backdrop-filter:blur(10px);
+}
+
+.logo{
+font-size:22px;
+font-weight:600;
+}
+
+.nav-links{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+color:#38bdf8;
+}
+
+.hero{
+text-align:center;
+padding:150px 20px;
+}
+
+.hero h2{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.hero span{
+color:#38bdf8;
+}
+
+.buttons{
+margin-top:25px;
+}
+
+.btn{
+background:#38bdf8;
+padding:12px 24px;
+border-radius:6px;
+text-decoration:none;
+color:black;
+margin-right:10px;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+.btn-outline{
+border:1px solid #38bdf8;
+padding:12px 24px;
+border-radius:6px;
+text-decoration:none;
+color:#38bdf8;
+transition:0.3s;
+}
+
+.btn-outline:hover{
+background:#38bdf8;
+color:black;
+}
+
+.about,.skills,.projects,.contact{
+padding:100px 10%;
+text-align:center;
+}
+
+.about p{
+max-width:700px;
+margin:auto;
+margin-top:20px;
+line-height:1.7;
+}
+
+.skill-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.skill{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+padding:18px;
+border-radius:10px;
+backdrop-filter:blur(10px);
+transition:0.3s;
+}
+
+.skill:hover{
+transform:translateY(-5px);
+background:rgba(56,189,248,0.15);
+}
+
+.projects{
+text-align:center;
+}
+
+.project-card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+padding:25px;
+margin-top:25px;
+border-radius:12px;
+max-width:500px;
+margin-left:auto;
+margin-right:auto;
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:translateY(-6px);
+border-color:#38bdf8;
+}
+
+.project-card a{
+display:inline-block;
+margin-top:10px;
+color:#38bdf8;
+text-decoration:none;
+}
+
+.contact a{
+color:#38bdf8;
+text-decoration:none;
+}
+
+.project-card img{
+width:100%;
+border-radius:10px;
+margin-bottom:15px;
+}
